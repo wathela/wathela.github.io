@@ -50,6 +50,8 @@ nav:
     url: "/data-science/"
   - title: "Tools"
     url: "/tools/"
+  - title: "Teaching & Talks"
+    url: "/teaching/"
   - title: "CV"
     url: "/cv/"
 

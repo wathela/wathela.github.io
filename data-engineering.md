@@ -33,15 +33,15 @@ permalink: /data-engineering/
 
         <h4>System Flowchart:</h4>
         <p align="center">
-            <img src="../assets/images/warchat_images/warchart_flowchart_wb.png" width="700px">
+            <img src="../assets/images/warchat_images/warchart_flowchart_wb.png" alt="WarChat system flowchart" width="700px">
         </p>
 
         <h4>Screenshots:</h4>
         <p align="center">
-            <img src="../assets/images/warchat_images/app_screen1.png" width="700px">
+            <img src="../assets/images/warchat_images/app_screen1.png" alt="WarChat app screenshot" width="700px">
         </p>
         <p align="center">
-            <img src="../assets/images/warchat_images/app_screen2.png" width="700px">
+            <img src="../assets/images/warchat_images/app_screen2.png" alt="WarChat app screenshot" width="700px">
         </p>
         <h4>Full source code Available on <a href="https://github.com/wathela/WarChat">GitHub</a>.</h4>
      
