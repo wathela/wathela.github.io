@@ -19,8 +19,6 @@ My interests sit where artificial intelligence meets the sky and the Earth. I us
 
 I also enjoy building open-source tools, searching for dark-sky observatory sites, and teaching GeoAI and Python to students across the region.
 
-[GitHub](https://github.com/wathela) · [Publications](/research/) · [Teaching & Talks](/teaching/) · [CV](/cv/)
-
 <div style="clear: both; margin-bottom: 1cm;"></div>
 
 ## Sample Projects
