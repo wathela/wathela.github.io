@@ -8,6 +8,11 @@ permalink: /cv/
 
 ## Employment
 
+### Postdoctoral Fellow  
+**American University of Sharjah, College of Arts and Sciences, UAE**  
+*February 2026 - Present*  
+- Estimating gamma-ray burst (GRB) afterglow emission using machine learning.  
+
 ### Canola Crop Identification  
 **Blue Dot Solutions, Poland**  
 *01 August – 01 November 2024*  
@@ -49,13 +54,18 @@ permalink: /cv/
 - Time Series and Data Analysis  
 - General Astrophysics   
 
+## Teaching
+
+- **GeoAI Course, November 2026:** instructor for a 30-hour, 12-session course with RCSSTEWA and the Royal Jordanian Geographic Center, from Python and machine learning to deep learning, object detection and GeoAI case studies. More on the [Teaching & Talks](/teaching/) page.
+
 ---
 
 ## Education and Qualifications
 
 ### PhD in Application of AI in Astrophysics  
 **Nicolaus Copernicus Astronomical Center, Polish Academy of Science**  
-*October 2020 - May 2025*  
+*October 2020 - May 2025 (degree awarded 29 May 2025)*  
+- Thesis: Detection of binary black hole (BBH) mergers from the Einstein Telescope using deep learning.  
 
 ### MSc in Astrophysics and Space Science  
 **University of Cape Town, South Africa**  
@@ -77,6 +87,16 @@ permalink: /cv/
 
 ## Publications
 
+- **Dark Sands, Clear Skies: A Satellite-Based Search for Optical Observatory Sites across the Arabian Gulf States**  
+  *Wathela Alhassan, Tomasz Bulik, Nidhal Guessoum*  
+  *arXiv preprint, 2 December 2026*  
+  [https://arxiv.org/abs/2612.01553](https://arxiv.org/abs/2612.01553)  
+
+- **Infrasound Newtonian Noise Estimation at the Einstein Telescope Candidate Site Sos Enattos**  
+  *Wathela Alhassan, D. Gondek-Rosińska, M. Suchenek, E. Fenyvesi, T. Bulik*  
+  *Classical and Quantum Gravity, 43, 215002, 2 November 2026*  
+  [https://doi.org/10.1088/1361-6382/aeb641](https://doi.org/10.1088/1361-6382/aeb641)  
+
 - **PyMerger: Detecting Binary Black Hole Merger from Einstein Telescope Using Deep Learning**  
   *Wathela Alhassan, T Bulik, M Suchenek*  
   *The Astrophysical Journal (ApJ), 16 December 2024*  
@@ -88,7 +108,7 @@ permalink: /cv/
   [https://doi.org/10.1093/mnras/stac3797](https://doi.org/10.1093/mnras/stac3797)  
 
 - **The FIRST Classifier: Compact and Extended Radio Sources Classification using Deep Convolutional Neural Networks**  
-  *Wathela Alhassan, Russ Taylor, M. Vaacari*  
+  *Wathela Alhassan, Russ Taylor, M. Vaccari*  
   *Monthly Notices of the Royal Astronomical Society, 28 July 2018*  
   [https://doi.org/10.1093/mnras/sty2038](https://doi.org/10.1093/mnras/sty2038)  
 
@@ -105,5 +125,5 @@ permalink: /cv/
 - AirByte dbt - Dagster - BigQuery
 - Git - Python - FastAPI - Flask - Pandas - scikit-learn - tensorflow
 - JavaScript - Leaflet - HTML - CSS - SQL - PostgreSQL - PostGIS
-- Geoserver - ARCGIS - QGIS - ERDAS - ENVI - QGIS 
+- Geoserver - ARCGIS - QGIS - ERDAS - ENVI
 - Astronomical Software: ds9, Top-cat, Aladdin  

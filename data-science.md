@@ -10,7 +10,7 @@ permalink: /data-science/
     <h2>Data Science Projects</h2>
 
     <!-- Building Damage Assessment using Sentinel-1-->
-    <div id="builiding-damage-S1">
+    <div id="building-damage-S1">
 
     <h3>Building Damage Assessment in Khartoum using Sentinel-1 Data</h3>
     <h4>Description:</h4>
@@ -21,7 +21,7 @@ permalink: /data-science/
     The map below visualizes detected damage, with a focus on the Soba Industrial Area.
 
     <p align="center">
-            <img src="../assets/images/map.png" width="700px">
+            <img src="../assets/images/map.png" alt="Map of detected building damage in Khartoum, focused on the Soba Industrial Area" width="700px">
     </p>
 
     <h4>Tools:</h4>
@@ -101,7 +101,7 @@ permalink: /data-science/
             <li><strong>Utilized Sentinel-2 images for unsupervised clustering.</strong></li>
             <li><strong>Explored K-means clustering algorithm.</strong></li>
             <li><strong>Python libraries: rasterio, scikit-learn, numpy, matplotlib</strong></li>
-            <li><strong>Read more:</strong>: <a href="https://towardsdatascience.com/sentinel-2-image-clustering-in-python-58f7f2c8a7f6">Towards Data Science Article</a> and check the vailable code on <a href="https://github.com/wathela/Sentinel2-clustering">GitHub</a>.</li>
+            <li><strong>Read more:</strong> <a href="https://towardsdatascience.com/sentinel-2-image-clustering-in-python-58f7f2c8a7f6">Towards Data Science Article</a> and check the available code on <a href="https://github.com/wathela/Sentinel2-clustering">GitHub</a>.</li>
         </ul>
     </div>
 </div>
