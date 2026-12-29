@@ -10,13 +10,15 @@ permalink: /research/
 ## Publications
 
 ### 1. Dark Sands, Clear Skies: A Satellite-Based Search for Optical Observatory Sites across the Arabian Gulf States
-**Authors**: Wathela Alhassan, Tomasz Bulik, Nidhal Guessoum  
-**Published**: 2 December 2026 (preprint)  
-**arXiv**: [2612.01553](https://arxiv.org/abs/2612.01553)  
-**Interactive map**: [gcc-observatory-sites](https://github.com/wathela/gcc-observatory-sites)
+**Authors**: Wathela Alhassan, T. Bulik, N. Guessoum  
+**Published**: 1 December 2026  
+**Journal**: arXiv preprint (astro-ph.IM)  
+**arXiv**: [2612.01553](https://arxiv.org/abs/2612.01553)
 
 **Summary**:  
-This study uses open satellite and reanalysis data to search the six Gulf Cooperation Council states for optical observatory sites, scoring each location on light pollution, clear-night frequency, aerosols, water vapour, upper-level winds, terrain and distance from settlements. The strongest candidates are in the highlands of northwestern Saudi Arabia, with Oman's Dhofar mountains as a second option and smaller dark sites in the UAE, Kuwait and Qatar.
+This study searches the six Gulf Cooperation Council states for optical observatory sites on a 15″ (about 460 m) grid, using only open satellite and reanalysis data. Nine criteria, including clear-night fraction, artificial sky glow, aerosol optical depth, water vapour, upper-level wind and elevation, are combined by multi-criteria analysis and validated against AERONET measurements and sixteen established observatories. The best sites lie in the north-western highlands of Saudi Arabia, near 2000 m with about 335 clear nights per year, and rank between Paranal and La Silla. The results can be explored on an [interactive map](https://github.com/wathela/gcc-observatory-sites).
+
+![Suitability for optical observatories across the GCC states](../assets/images/gcc_suitability.png)
 
 ---
 
@@ -24,11 +26,12 @@ This study uses open satellite and reanalysis data to search the six Gulf Cooper
 **Authors**: Wathela Alhassan, D. Gondek-Rosińska, M. Suchenek, E. Fenyvesi, T. Bulik  
 **Published**: 2 November 2026  
 **Journal**: Classical and Quantum Gravity, Volume 43, Number 21, 215002  
-**DOI**: [10.1088/1361-6382/aeb641](https://doi.org/10.1088/1361-6382/aeb641)  
-**arXiv**: [2607.21154](https://arxiv.org/abs/2607.21154)
+**DOI**: [10.1088/1361-6382/aeb641](https://doi.org/10.1088/1361-6382/aeb641)
 
 **Summary**:  
-This paper analyses multi-season infrasound recordings from microphones at the surface and at depths of 84 m and 160 m at Sos Enattos, Sardinia, and uses them to estimate atmospheric Newtonian noise for an Einstein Telescope-sized cavern. Surface-driven noise exceeds the ET-D sensitivity at some frequencies in median conditions, while underground noise is lower but can still exceed it at the deepest station because of local human-made sources.
+This work analyses more than two years of infrasound recordings from microphones at the surface and at 84 m and 160 m depth in the Sos Enattos mine, a candidate site for the Einstein Telescope (ET). It characterises the seasonal and depth dependence of the acoustic field and estimates the resulting atmospheric Newtonian noise for an ET-sized cavern. Underground placement strongly suppresses the noise, but local sources in the underground infrastructure can still push it above the ET-D sensitivity at the deepest station.
+
+![Infrasound Newtonian noise compared with the ET-D sensitivity](../assets/images/sos_enattos_nn.png)
 
 ---
 
