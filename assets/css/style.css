@@ -43,4 +43,23 @@ body {
     div[style*="display: flex"] > div {
         flex: 1 1 100%;
     }
-    } 
+    }
+
+  .linkedin-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0.2em 0 0.8em;
+    padding: 10px 22px;
+    background: #0A66C2;
+    color: #fff;
+    font-size: 1.15em;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 999px;
+  }
+  .linkedin-button:hover,
+  .linkedin-button:focus {
+    background: #004182;
+    color: #fff;
+  }
