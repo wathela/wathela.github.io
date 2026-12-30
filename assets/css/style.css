@@ -48,13 +48,13 @@ body {
   .linkedin-button {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    margin: 0.2em 0 0.8em;
-    padding: 10px 22px;
+    gap: 6px;
+    margin: 0 0 0.5em;
+    padding: 4px 12px;
     background: #0A66C2;
     color: #fff;
-    font-size: 1.15em;
-    font-weight: bold;
+    font-size: 0.9em;
+    font-weight: normal;
     text-decoration: none;
     border-radius: 999px;
   }
